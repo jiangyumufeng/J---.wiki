@@ -9,3 +9,5 @@ Welcome to the J--- wiki!
 4、零基础学校spring，http://blog.csdn.net/column/details/springlearning.html
 
 5、phpstorm+xdebug,http://www.cnblogs.com/jsn521/p/3399997.html
+
+6、PHP 标准规范 https://psr.phphub.org/
