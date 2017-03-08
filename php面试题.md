@@ -5,12 +5,15 @@ function b() {
     return $a++;
 }
 echo $a;echo $a++;echo b();echo b();
+5,5,0,1.$a++表示先引用后增加
 
 2.下面代码片段输出什么？
 echo count('432') + count(false);
+2
 
 3.下面代码输出什么？
 $a = 0;echo isset($a);echo empty($a);echo is_null($a);
+1，1
 
 4.找出'/var'文件夹下所有文件名称等于'test'的文件，并输出文件的绝对路径。
 
