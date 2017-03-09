@@ -31,4 +31,7 @@ $a = 0;echo isset($a);echo empty($a);echo is_null($a);
 
 11.Mysql相关。假如有一张成绩表，字段有学生姓名，课程，成绩。请获得各课程排名前10的学生的成绩。
 
+
 12.Mysql相关。假如有一张用户表，字段有用户名，注册时间。请获得注册时间第二大的用户数据。
+
+select COUNT(username),created_time from user GROUP BY created_time ORDER BY COUNT(username) DESC;
