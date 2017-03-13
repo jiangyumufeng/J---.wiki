@@ -68,11 +68,7 @@ for ($i=0;$i<count($demo_array);$i++) {
 
 // 打印结果集
 
-echo '<pre>';
-
 var_dump($demo_array);
-
-echo '</pre>';
 
 2)从大到小
 
@@ -106,8 +102,4 @@ for ($i=0;$i<count($demo_array);$i++) {
 
 // 打印结果集
 
-echo '<pre>';
-
 var_dump($demo_array);
-
-echo '</pre>';
