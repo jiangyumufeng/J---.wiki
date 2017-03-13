@@ -39,6 +39,7 @@ select COUNT(username),created_time from user GROUP BY created_time ORDER BY COU
 13.冒泡排序
 
 1)从小到大
+
 $demo_array = array(23,15,43,25,54,2,6,82,11,5,21,32,65);
 
 // 第一层for循环可以理解为从数组中键为0开始循环到最后一个
