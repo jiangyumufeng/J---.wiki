@@ -103,3 +103,7 @@ for ($i=0;$i<count($demo_array);$i++) {
 // 打印结果集
 
 var_dump($demo_array);
+
+
+
+14.用 php 抓取 https 加密的链接
